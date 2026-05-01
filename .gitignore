@@ -1,0 +1,21 @@
+# Per-run logs
+logs/
+
+# Windows junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PowerShell
+*.ps1.bak
+
+# OS noise
+.DS_Store
