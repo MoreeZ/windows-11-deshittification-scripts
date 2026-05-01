@@ -1,9 +1,5 @@
 # windows-11-deshittification-scripts
 
-Interactive Windows 11 tweaks + bloat replacement. All changes reversible.
-
-Repo: <https://github.com/MoreeZ/windows-11-deshittification-scripts>
-
 ## Run
 
 **Double-click `run.bat`** — picks a menu of what to do:
